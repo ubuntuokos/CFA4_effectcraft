@@ -1,6 +1,6 @@
 # Measured keyframe fidelity
 
-The [AE 2026 replacement acceptance gates](ae-2026-acceptance.md) define the broader
+The [AE 2026 replacement acceptance gates](https://github.com/ubuntuokos/CFA4-Plans/blob/main/archive/source-documents/CFA4_effectcraft/docs/fidelity/ae-2026-acceptance.md) define the broader
 target across workflows, rendered output, work-project compatibility, performance and platforms.
 
 [Object Matte](object-matte.md) has a comparison plan (clips, prompt, per-frame IoU and the other

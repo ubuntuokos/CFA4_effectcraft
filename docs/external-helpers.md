@@ -6,7 +6,7 @@ registers every effect a helper lists as an ordinary plug-in effect: it shows up
 Presets, has normal properties (keyframes, expressions, Effect Controls) and renders through
 the helper. Helpers exist to run native code, such as an OpenFX plug-in host, **outside**
 EffectCraft's process. If a helper crashes or hangs, EffectCraft shows the error on the effect
-and carries on. See [ADR 0001](adr/0001-external-effect-helpers.md) for why.
+and carries on. See [ADR 0001](https://github.com/ubuntuokos/CFA4-Plans/blob/main/archive/source-documents/CFA4_effectcraft/docs/adr/0001-external-effect-helpers.md) for why.
 
 ## Using helpers
 

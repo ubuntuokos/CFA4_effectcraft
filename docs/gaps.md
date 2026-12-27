@@ -317,7 +317,7 @@ Issues #41–#47 (all from the Linux AppImage 0.1.1, 5 October): panning the vie
   repository still has to be created and filled.
 - Native plug-in formats (OpenFX first) run only in **external effect helpers**, separate
   processes behind a safe, versioned protocol ([external-helpers.md](external-helpers.md),
-  [ADR 0001](adr/0001-external-effect-helpers.md)): the core gains no native code and no
+  [ADR 0001](https://github.com/ubuntuokos/CFA4-Plans/blob/main/archive/source-documents/CFA4_effectcraft/docs/adr/0001-external-effect-helpers.md)): the core gains no native code and no
   `unsafe`, and a crashing plug-in is an error on the effect. The helpers themselves ship
   separately.
 - Features that come from third parties in After Effects are extensions in EffectCraft too, built
