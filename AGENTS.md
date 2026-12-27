@@ -70,7 +70,7 @@ EffectCraft is an open-source, Rust-native motion-graphics and compositing app (
 - Time is `effectcraft_time::Tick` (254 016 000 000 per second); keyframe times are layer time.
 - Everything animatable is a `Property` in the layer's `PropGroup` tree, addressed by path (`transform/position`, `effects/#1/blurriness`, `@uid`).
 - Commands live in `crates/engine` (id, label, menu path, shortcut, params, `enabled()`, `run()`); the UI, CLI, control channel and MCP dispatch by id. Interactive widgets have automation ids; UI state is serde.
-- Progress docs: [`ROADMAP.md`](ROADMAP.md), [`docs/gaps.md`](docs/gaps.md) (ranked work list), [`docs/target-app-parity.md`](docs/target-app-parity.md). Other docs: [`CONTRIBUTING.md`](CONTRIBUTING.md), [`docs/testing.md`](docs/testing.md), [`docs/agents.md`](docs/agents.md) (driving the app over MCP and the control channel), [`docs/control-protocol.md`](docs/control-protocol.md), [`docs/contributors.md`](docs/contributors.md).
+- Read the approved project plan in [CFA4-Plans](https://github.com/ubuntuokos/CFA4-Plans/blob/main/README.md). Historical progress snapshots: [`ROADMAP.md`](https://github.com/ubuntuokos/CFA4-Plans/blob/main/archive/source-documents/CFA4_effectcraft/ROADMAP.md), [`docs/gaps.md`](docs/gaps.md) (ranked work list), [`docs/target-app-parity.md`](docs/target-app-parity.md). Other docs: [`CONTRIBUTING.md`](CONTRIBUTING.md), [`docs/testing.md`](docs/testing.md), [`docs/agents.md`](docs/agents.md) (driving the app over MCP and the control channel), [`docs/control-protocol.md`](docs/control-protocol.md), [`docs/contributors.md`](docs/contributors.md).
 
 ### Checks
 For the crates you changed: `cargo fmt`, `cargo clippy -p <crate> --all-targets`, `cargo test -p <crate>`, or `cargo xtask ci --affected` (the gates scoped to the crates a change can affect). Full `cargo xtask ci`: fmt, clippy, tests, pdf-deps, lock-patches, layers, assets, wasm.
@@ -82,5 +82,5 @@ For the crates you changed: `cargo fmt`, `cargo clippy -p <crate> --all-targets`
 - Run: `cargo run -p effectcraft -- --control 9877` (JSON lines, `docs/control-protocol.md`); the headless `snapshot` example renders a frame.
 - Community links (Help menu, About, header Discord button): https://discord.gg/artcraft, https://getartcraft.com, https://getartcraft.com/apps/effectcraft, https://github.com/storytold/effectcraft.
 - About-window credits: `contributors/people.toml`; `contributors/contributors.json` is generated. See `docs/contributors.md`.
-- `plan/` is an optional gitignored notebook (`plan/aftereffects/` may hold reference notes).
+- Project plans and development records belong in CFA4-Plans.
 - Some workflow files still run their own jobs.

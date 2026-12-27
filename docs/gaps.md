@@ -5,7 +5,7 @@
 An honest assessment of how far EffectCraft is from being a real replacement for After Effects,
 and the work that closes the gap. This document is meant for contributors and agents choosing
 what to work on. [target-app-parity.md](target-app-parity.md) holds the numbers and how they were
-measured; the [ROADMAP](../ROADMAP.md) summarises both. Estimates marked "≈" are judgements from
+measured; the [ROADMAP](https://github.com/ubuntuokos/CFA4-Plans/blob/main/archive/source-documents/CFA4_effectcraft/ROADMAP.md) summarises both. Estimates marked "≈" are judgements from
 the evidence listed, not measurements. Hours are Opus 5.5 agent wall-clock hours, calibrated in
 [target-app-parity.md](target-app-parity.md#calibration-of-the-hours). Update this file when the
 evidence changes.
@@ -47,7 +47,7 @@ because 179 issues were closed with regression tests between 5 and 10 October.
 
 ## Every known gap, ranked
 
-**Alpha blockers: none.** Every core workflow passes the [alpha gate](roadmap.md#alpha-gate); the
+**Alpha blockers: none.** Every core workflow passes the [alpha gate](https://github.com/ubuntuokos/CFA4-Plans/blob/main/archive/source-documents/CFA4_effectcraft/docs/roadmap.md#alpha-gate); the
 entries below are what stands between alpha and beta (gap 1 decides beta). The rough edges the
 gate lists live in gaps 5, 8, 9, 10, 11 and 17.
 

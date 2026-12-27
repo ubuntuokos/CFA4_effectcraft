@@ -243,7 +243,7 @@ for production client work. In particular:
 
 EffectCraft is in **alpha**: about 91% of the features tracked in
 [docs/target-app-parity.md](docs/target-app-parity.md) exist, and we estimate it is about 45% of the
-way to being ready for full professional production work. The [ROADMAP](ROADMAP.md) has the plan,
+way to being ready for full professional production work. The [ROADMAP](https://github.com/ubuntuokos/CFA4-Plans/blob/main/archive/source-documents/CFA4_effectcraft/ROADMAP.md) has the plan,
 [docs/target-app-parity.md](docs/target-app-parity.md) the measurement and [docs/gaps.md](docs/gaps.md)
 every known shortfall. The web build ([docs/web.md](docs/web.md)) runs the full app in the browser.
 [Bug reports](https://github.com/storytold/effectcraft/issues) are the most useful thing you can
